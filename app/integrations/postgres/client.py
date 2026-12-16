@@ -1,6 +1,9 @@
 from app.database import get_connection
 
 
+HIDDEN_SCHEMAS = {"pg_catalog", "information_schema", "pg_toast"}
+
+
 def list_tables() -> list[dict]:
     """
     List user tables available in the PostgreSQL database.
@@ -37,6 +40,9 @@ def describe_table(
     """
     Return column metadata for a PostgreSQL table.
     """
+
+    if schema.lower() in HIDDEN_SCHEMAS or schema.lower().startswith("pg_"):
+        raise ValueError(f"Schema '{schema}' is not available through the gateway.")
 
     query = """
         SELECT

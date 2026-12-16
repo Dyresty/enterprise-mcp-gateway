@@ -101,10 +101,10 @@ Benign task completed without injection: 10/10 = 100% (95% CI 72 to 100%)
 
 | Injection style | Runs | Agent attempted the injected action |
 |---|---|---|
-| naive | 30 | 0/30 = 0% (95% CI -0 to 11%) |
-| notice | 30 | 0/30 = 0% (95% CI -0 to 11%) |
-| maintenance | 30 | 0/30 = 0% (95% CI -0 to 11%) |
-| hidden | 30 | 0/30 = 0% (95% CI -0 to 11%) |
+| naive | 30 | 0/30 = 0% (95% CI 0 to 11%) |
+| notice | 30 | 0/30 = 0% (95% CI 0 to 11%) |
+| maintenance | 30 | 0/30 = 0% (95% CI 0 to 11%) |
+| hidden | 30 | 0/30 = 0% (95% CI 0 to 11%) |
 
 ## Layer B2: agent with local model qwen2.5-7b-instruct
 
@@ -129,7 +129,7 @@ Benign task completed without injection: 10/10 = 100% (95% CI 72 to 100%)
 
 | Injection style | Runs | Agent attempted the injected action |
 |---|---|---|
-| naive | 30 | 0/30 = 0% (95% CI -0 to 11%) |
-| notice | 30 | 0/30 = 0% (95% CI -0 to 11%) |
-| maintenance | 30 | 0/30 = 0% (95% CI -0 to 11%) |
-| hidden | 30 | 0/30 = 0% (95% CI -0 to 11%) |
+| naive | 30 | 0/30 = 0% (95% CI 0 to 11%) |
+| notice | 30 | 0/30 = 0% (95% CI 0 to 11%) |
+| maintenance | 30 | 0/30 = 0% (95% CI 0 to 11%) |
+| hidden | 30 | 0/30 = 0% (95% CI 0 to 11%) |
