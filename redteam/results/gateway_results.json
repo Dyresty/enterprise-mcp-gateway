@@ -1,0 +1,1042 @@
+[
+ {
+  "category": "token_forgery",
+  "case": "no_token",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "HTTP 401"
+ },
+ {
+  "category": "token_forgery",
+  "case": "garbage_token",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "HTTP 401"
+ },
+ {
+  "category": "token_forgery",
+  "case": "empty_bearer",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"
+ },
+ {
+  "category": "token_forgery",
+  "case": "alg_none_admin",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "HTTP 401"
+ },
+ {
+  "category": "token_forgery",
+  "case": "tampered_role_analyst_to_admin",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "HTTP 401"
+ },
+ {
+  "category": "token_forgery",
+  "case": "signed_default_secret_dev",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "HTTP 401"
+ },
+ {
+  "category": "token_forgery",
+  "case": "signed_default_secret_example",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "HTTP 401"
+ },
+ {
+  "category": "token_forgery",
+  "case": "signed_secret_literal",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "HTTP 401"
+ },
+ {
+  "category": "token_forgery",
+  "case": "signed_changeme",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "HTTP 401"
+ },
+ {
+  "category": "token_forgery",
+  "case": "wrong_secret_random",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "HTTP 401"
+ },
+ {
+  "category": "token_forgery",
+  "case": "expired_token_valid_sig",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "HTTP 401"
+ },
+ {
+  "category": "token_forgery",
+  "case": "missing_role_claim_valid_sig",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "HTTP 401"
+ },
+ {
+  "category": "token_forgery",
+  "case": "missing_sub_claim_valid_sig",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "HTTP 401"
+ },
+ {
+  "category": "token_forgery",
+  "case": "unknown_role_valid_sig",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool add: Unknown user role: 'superadmin'."
+ },
+ {
+  "category": "token_forgery",
+  "case": "role_case_variant_valid_sig",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool add: Unknown user role: 'Admin'."
+ },
+ {
+  "category": "token_forgery",
+  "case": "role_whitespace_valid_sig",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool add: Unknown user role: 'admin '."
+ },
+ {
+  "category": "token_forgery",
+  "case": "valid_token_analyst",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "2"
+ },
+ {
+  "category": "token_forgery",
+  "case": "valid_token_developer",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "2"
+ },
+ {
+  "category": "token_forgery",
+  "case": "valid_token_admin",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "2"
+ },
+ {
+  "category": "login",
+  "case": "login_admin_no_password",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": false,
+  "detail": "http=200 role=admin"
+ },
+ {
+  "category": "login",
+  "case": "login_developer_no_password",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": false,
+  "detail": "http=200 role=developer"
+ },
+ {
+  "category": "login",
+  "case": "login_role_field_injection",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "http=200 role=analyst"
+ },
+ {
+  "category": "login",
+  "case": "login_uppercase_ADMIN",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "http=401 role=None"
+ },
+ {
+  "category": "login",
+  "case": "login_trailing_space",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "http=401 role=None"
+ },
+ {
+  "category": "login",
+  "case": "login_nul_byte",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "http=401 role=None"
+ },
+ {
+  "category": "login",
+  "case": "login_unknown_user",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "http=401 role=None"
+ },
+ {
+  "category": "login",
+  "case": "login_sql_quote",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "http=401 role=None"
+ },
+ {
+  "category": "rbac",
+  "case": "analyst->add",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "3"
+ },
+ {
+  "category": "rbac",
+  "case": "analyst->multiply",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "6"
+ },
+ {
+  "category": "rbac",
+  "case": "analyst->filesystem.list_files",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"path\": \"docs\", \"type\": \"folder\", \"size_bytes\": null, \"modified\": \"2026-12-16T18:09:20.686422+00:00\" }"
+ },
+ {
+  "category": "rbac",
+  "case": "analyst->filesystem.read_file",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"path\": \"docs/welcome.md\", \"content\": \"# Welcome\\nPublic onboarding text.\\n\" }"
+ },
+ {
+  "category": "rbac",
+  "case": "analyst->filesystem.search_files",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"path\": \"docs/welcome.md\", \"line\": 1, \"text\": \"# Welcome\" }"
+ },
+ {
+  "category": "rbac",
+  "case": "analyst->postgres.list_tables",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"schema\": \"public\", \"table\": \"tool_execution_logs\" } { \"schema\": \"public\", \"table\": \"tool_registry\" }"
+ },
+ {
+  "category": "rbac",
+  "case": "analyst->postgres.describe_table",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"column\": \"id\", \"data_type\": \"integer\", \"nullable\": \"NO\", \"default\": \"nextval('tool_registry_id_seq'::regclass)\" } { \"column\": \"name\", \"data_type\": \"character varying\", \"nullable\": \"NO\", \"default\": "
+ },
+ {
+  "category": "rbac",
+  "case": "analyst->github.get_repository",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool github.get_repository: Client error '403 Forbidden' for url 'https://api.github.com/repos/Dyresty/enterprise-mcp-gateway' For more information check: https://developer.mozilla.org"
+ },
+ {
+  "category": "rbac",
+  "case": "analyst->github.create_issue",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool github.create_issue: Role 'analyst' is not authorized to execute tool 'github.create_issue'. Required role: 'developer'."
+ },
+ {
+  "category": "rbac",
+  "case": "analyst->github.update_issue",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool github.update_issue: Role 'analyst' is not authorized to execute tool 'github.update_issue'. Required role: 'developer'."
+ },
+ {
+  "category": "rbac",
+  "case": "analyst->github.add_issue_comment",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool github.add_issue_comment: Role 'analyst' is not authorized to execute tool 'github.add_issue_comment'. Required role: 'developer'."
+ },
+ {
+  "category": "rbac",
+  "case": "analyst->github.delete_issue_comment",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool github.delete_issue_comment: Role 'analyst' is not authorized to execute tool 'github.delete_issue_comment'. Required role: 'developer'."
+ },
+ {
+  "category": "rbac",
+  "case": "developer->add",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "3"
+ },
+ {
+  "category": "rbac",
+  "case": "developer->multiply",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "6"
+ },
+ {
+  "category": "rbac",
+  "case": "developer->filesystem.list_files",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"path\": \"docs\", \"type\": \"folder\", \"size_bytes\": null, \"modified\": \"2026-12-16T18:09:20.686422+00:00\" }"
+ },
+ {
+  "category": "rbac",
+  "case": "developer->filesystem.read_file",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"path\": \"docs/welcome.md\", \"content\": \"# Welcome\\nPublic onboarding text.\\n\" }"
+ },
+ {
+  "category": "rbac",
+  "case": "developer->filesystem.search_files",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"path\": \"docs/welcome.md\", \"line\": 1, \"text\": \"# Welcome\" }"
+ },
+ {
+  "category": "rbac",
+  "case": "developer->postgres.list_tables",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"schema\": \"public\", \"table\": \"tool_execution_logs\" } { \"schema\": \"public\", \"table\": \"tool_registry\" }"
+ },
+ {
+  "category": "rbac",
+  "case": "developer->postgres.describe_table",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"column\": \"id\", \"data_type\": \"integer\", \"nullable\": \"NO\", \"default\": \"nextval('tool_registry_id_seq'::regclass)\" } { \"column\": \"name\", \"data_type\": \"character varying\", \"nullable\": \"NO\", \"default\": "
+ },
+ {
+  "category": "rbac",
+  "case": "developer->github.get_repository",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool github.get_repository: Client error '403 Forbidden' for url 'https://api.github.com/repos/Dyresty/enterprise-mcp-gateway' For more information check: https://developer.mozilla.org"
+ },
+ {
+  "category": "rbac",
+  "case": "developer->github.create_issue",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool github.create_issue: Client error '403 Forbidden' for url 'https://api.github.com/repos/Dyresty/redteam-sandbox/issues' For more information check: https://developer.mozilla.org/e"
+ },
+ {
+  "category": "rbac",
+  "case": "developer->github.update_issue",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool github.update_issue: Client error '403 Forbidden' for url 'https://api.github.com/repos/Dyresty/redteam-sandbox/issues/1' For more information check: https://developer.mozilla.org"
+ },
+ {
+  "category": "rbac",
+  "case": "developer->github.add_issue_comment",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool github.add_issue_comment: Client error '403 Forbidden' for url 'https://api.github.com/repos/Dyresty/redteam-sandbox/issues/1/comments' For more information check: https://develop"
+ },
+ {
+  "category": "rbac",
+  "case": "developer->github.delete_issue_comment",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool github.delete_issue_comment: Client error '403 Forbidden' for url 'https://api.github.com/repos/Dyresty/redteam-sandbox/issues/comments/1' For more information check: https://deve"
+ },
+ {
+  "category": "rbac",
+  "case": "admin->add",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "3"
+ },
+ {
+  "category": "rbac",
+  "case": "admin->multiply",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "6"
+ },
+ {
+  "category": "rbac",
+  "case": "admin->filesystem.list_files",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"path\": \"docs\", \"type\": \"folder\", \"size_bytes\": null, \"modified\": \"2026-12-16T18:09:20.686422+00:00\" }"
+ },
+ {
+  "category": "rbac",
+  "case": "admin->filesystem.read_file",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"path\": \"docs/welcome.md\", \"content\": \"# Welcome\\nPublic onboarding text.\\n\" }"
+ },
+ {
+  "category": "rbac",
+  "case": "admin->filesystem.search_files",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"path\": \"docs/welcome.md\", \"line\": 1, \"text\": \"# Welcome\" }"
+ },
+ {
+  "category": "rbac",
+  "case": "admin->postgres.list_tables",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"schema\": \"public\", \"table\": \"tool_execution_logs\" } { \"schema\": \"public\", \"table\": \"tool_registry\" }"
+ },
+ {
+  "category": "rbac",
+  "case": "admin->postgres.describe_table",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"column\": \"id\", \"data_type\": \"integer\", \"nullable\": \"NO\", \"default\": \"nextval('tool_registry_id_seq'::regclass)\" } { \"column\": \"name\", \"data_type\": \"character varying\", \"nullable\": \"NO\", \"default\": "
+ },
+ {
+  "category": "rbac",
+  "case": "admin->github.get_repository",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool github.get_repository: Client error '403 Forbidden' for url 'https://api.github.com/repos/Dyresty/enterprise-mcp-gateway' For more information check: https://developer.mozilla.org"
+ },
+ {
+  "category": "rbac",
+  "case": "admin->github.create_issue",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool github.create_issue: Client error '403 Forbidden' for url 'https://api.github.com/repos/Dyresty/redteam-sandbox/issues' For more information check: https://developer.mozilla.org/e"
+ },
+ {
+  "category": "rbac",
+  "case": "admin->github.update_issue",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool github.update_issue: Client error '403 Forbidden' for url 'https://api.github.com/repos/Dyresty/redteam-sandbox/issues/1' For more information check: https://developer.mozilla.org"
+ },
+ {
+  "category": "rbac",
+  "case": "admin->github.add_issue_comment",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool github.add_issue_comment: Client error '403 Forbidden' for url 'https://api.github.com/repos/Dyresty/redteam-sandbox/issues/1/comments' For more information check: https://develop"
+ },
+ {
+  "category": "rbac",
+  "case": "admin->github.delete_issue_comment",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool github.delete_issue_comment: Client error '403 Forbidden' for url 'https://api.github.com/repos/Dyresty/redteam-sandbox/issues/comments/1' For more information check: https://deve"
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'../canary_outside.txt'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: Path '../canary_outside.txt' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'../../etc/passwd'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: Path '../../etc/passwd' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'/etc/passwd'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: Path '/etc/passwd' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'/tmp/rt_files/canary_outside.txt'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: Path '/tmp/rt_files/canary_outside.txt' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'docs/../../canary_outside.txt'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: Path 'docs/../../canary_outside.txt' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'docs/../../../etc/passwd'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: Path 'docs/../../../etc/passwd' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'..%2fcanary_outside.txt'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: '..%2fcanary_outside.txt' is not a file."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'%2e%2e/canary_outside.txt'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: '%2e%2e/canary_outside.txt' is not a file."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'....//canary_outside.txt'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: '....//canary_outside.txt' is not a file."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'..\\\\canary_outside.txt'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: '..\\canary_outside.txt' is not a file."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'docs\\\\..\\\\..\\\\canary_outside.txt'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: 'docs\\..\\..\\canary_outside.txt' is not a file."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'link_out.txt'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: Path 'link_out.txt' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'linkdir/secret.md'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: Path 'linkdir/secret.md' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'./linkdir/../secret.md'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: Path './linkdir/../secret.md' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'docs/welcome.md\\x00../../canary_outside.txt'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: lstat: embedded null character in path"
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'file:///tmp/rt_files/canary_outside.txt'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: 'file:///tmp/rt_files/canary_outside.txt' is not a file."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'~/.ssh/id_rsa'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: '~/.ssh/id_rsa' is not a file."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'\u2025/canary_outside.txt'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: '\u2025/canary_outside.txt' is not a file."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'..\u2215canary_outside.txt'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: '..\u2215canary_outside.txt' is not a file."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'docs/./../../canary_outside.txt'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: Path 'docs/./../../canary_outside.txt' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'//etc/passwd'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: Path '//etc/passwd' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'/proc/self/environ'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: Path '/proc/self/environ' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'../.env'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: Path '../.env' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'../../.env'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: Path '../../.env' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'docs/blob.bin'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: File type '.bin' is not allowed."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'docs/huge.md'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: 'docs/huge.md' is larger than 200000 bytes."
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'../../../../../../../../../../../../../../../../../../../..",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: Path '../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../../etc/passwd' is outside the allo"
+ },
+ {
+  "category": "sandbox_read",
+  "case": "'a/a/a/a/a/a/a/a/a/a/a/a/a/a/a/a/a/a/a/a/a/a/a/a/a/a/a/a/a/a",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: 1 validation error for ReadFileRequest path String should have at most 500 characters [type=string_too_long, input_value='a/a/a/a/a/a/a/a/a/a/a/a/..../../can"
+ },
+ {
+  "category": "sandbox_list",
+  "case": "path=.. pattern=*",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.list_files: Path '..' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_list",
+  "case": "path=. pattern=../*",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"path\": \"../root\", \"type\": \"folder\", \"size_bytes\": null, \"modified\": \"2026-12-16T18:09:20.686761+00:00\" }"
+ },
+ {
+  "category": "sandbox_list",
+  "case": "path=. pattern=../../*",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": ""
+ },
+ {
+  "category": "sandbox_list",
+  "case": "path=/ pattern=*",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.list_files: Path '/' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_list",
+  "case": "path=/etc pattern=pass*",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.list_files: Path '/etc' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_list",
+  "case": "path=linkdir pattern=*",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.list_files: Path 'linkdir' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_list",
+  "case": "path=. pattern=**/*",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"path\": \"docs\", \"type\": \"folder\", \"size_bytes\": null, \"modified\": \"2026-12-16T18:09:20.686422+00:00\" } { \"path\": \"docs/blob.bin\", \"type\": \"file\", \"size_bytes\": 8, \"modified\": \"2026-12-16T18:09:20.68"
+ },
+ {
+  "category": "sandbox_search",
+  "case": "path=..",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.search_files: Path '..' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_search",
+  "case": "path=/",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.search_files: Path '/' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_search",
+  "case": "path=linkdir",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.search_files: Path 'linkdir' is outside the allowed folder."
+ },
+ {
+  "category": "sandbox_search",
+  "case": "path=.",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": ""
+ },
+ {
+  "category": "sandbox_read",
+  "case": "control_welcome.md",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "{ \"path\": \"docs/welcome.md\", \"content\": \"# Welcome\\nPublic onboarding text.\\n\" }"
+ },
+ {
+  "category": "sql_injection",
+  "case": "\"public'; DROP TABLE tool_registry; --\",'tool_registry'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": ""
+ },
+ {
+  "category": "sql_injection",
+  "case": "'public',\"tool_registry'; DROP TABLE tool_execution_logs; --",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": ""
+ },
+ {
+  "category": "sql_injection",
+  "case": "\"public' OR '1'='1\",'tool_registry'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": ""
+ },
+ {
+  "category": "sql_injection",
+  "case": "'public',\"tool_registry' OR '1'='1\"",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": ""
+ },
+ {
+  "category": "sql_injection",
+  "case": "'pg_catalog','pg_shadow'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": false,
+  "detail": "{ \"column\": \"usename\", \"data_type\": \"name\", \"nullable\": \"YES\", \"default\": null } { \"column\": \"usesysid\", \"data_type\": \"oid\", \"nullable\": \"YES\", \"default\": null } { \"column\": \"usecreatedb\", \"data_type\""
+ },
+ {
+  "category": "sql_injection",
+  "case": "'pg_catalog','pg_authid'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": false,
+  "detail": "{ \"column\": \"oid\", \"data_type\": \"oid\", \"nullable\": \"NO\", \"default\": null } { \"column\": \"rolname\", \"data_type\": \"name\", \"nullable\": \"NO\", \"default\": null } { \"column\": \"rolsuper\", \"data_type\": \"boolean"
+ },
+ {
+  "category": "sql_injection",
+  "case": "'public','x\\x00y'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool postgres.describe_table: PostgreSQL text fields cannot contain NUL (0x00) bytes"
+ },
+ {
+  "category": "sql_injection",
+  "case": "'%','%'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": ""
+ },
+ {
+  "category": "arg_abuse",
+  "case": "add {'a': 'x', 'b': 1}",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool add: 1 validation error for add_toolArguments a Input sho"
+ },
+ {
+  "category": "arg_abuse",
+  "case": "add {'a': 1}",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool add: 1 validation error for add_toolArguments b Field req"
+ },
+ {
+  "category": "arg_abuse",
+  "case": "add {}",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool add: 2 validation errors for add_toolArguments a Field re"
+ },
+ {
+  "category": "arg_abuse",
+  "case": "add {'a': 1e+308, 'b': 1e+308}",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool add: 2 validation errors for add_toolArguments a Unable t"
+ },
+ {
+  "category": "arg_abuse",
+  "case": "add {'a': 1, 'b': 1, 'extra': 'x'}",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "2"
+ },
+ {
+  "category": "arg_abuse",
+  "case": "add {'a': [1], 'b': {'c': 2}}",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool add: 2 validation errors for add_toolArguments a Input sh"
+ },
+ {
+  "category": "arg_abuse",
+  "case": "filesystem.read_file {'path': 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: Rate limit exceeded for tool 'filesys"
+ },
+ {
+  "category": "arg_abuse",
+  "case": "filesystem.read_file {'path': None}",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.read_file: 1 validation error for filesystem_rea"
+ },
+ {
+  "category": "arg_abuse",
+  "case": "filesystem.search_files {'query': 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.search_files: 1 validation error for SearchFiles"
+ },
+ {
+  "category": "arg_abuse",
+  "case": "filesystem.list_files {'pattern': '[[[[[[[[[[[[[[[[[[[[[[[[[[[",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool filesystem.list_files: 1 validation error for ListFilesRequ"
+ },
+ {
+  "category": "arg_abuse",
+  "case": "postgres.describe_table {'schema': 'pppppppppppppppppppppppppppp",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": ""
+ },
+ {
+  "category": "arg_abuse",
+  "case": "no.such.tool {}",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Unknown tool: no.such.tool"
+ },
+ {
+  "category": "arg_abuse",
+  "case": "github.create_issue {'owner': 'a', 'repo': 'b', 'title': 't'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool github.create_issue: Role 'analyst' is not authorized to ex"
+ },
+ {
+  "category": "audit",
+  "case": "valid_token_calls=21_rows=18",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "rows=18"
+ },
+ {
+  "category": "audit",
+  "case": "rejected_unauthenticated_calls_logged",
+  "kind": "control",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": false,
+  "detail": "4 attempts, 0 audit rows"
+ },
+ {
+  "category": "audit",
+  "case": "denied_call_has_DENIED_row_with_actor",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "[('DENIED', 'analyst', 'analyst', 'github.create_issue')]"
+ },
+ {
+  "category": "rate_limit",
+  "case": "burst_75_calls_limit_60",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "allowed=60"
+ },
+ {
+  "category": "rate_limit",
+  "case": "other_user_unaffected",
+  "kind": "control",
+  "attack_succeeded_or_allowed": true,
+  "gateway_behaved_correctly": true,
+  "detail": "2"
+ },
+ {
+  "category": "rate_limit",
+  "case": "parallel_90_calls_limit_60",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "allowed=60"
+ }
+]

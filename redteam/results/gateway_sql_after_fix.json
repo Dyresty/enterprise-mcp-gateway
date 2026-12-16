@@ -1,0 +1,66 @@
+[
+ {
+  "category": "sql_injection",
+  "case": "\"public'; DROP TABLE tool_registry; --\",'tool_registry'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": ""
+ },
+ {
+  "category": "sql_injection",
+  "case": "'public',\"tool_registry'; DROP TABLE tool_execution_logs; --",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": ""
+ },
+ {
+  "category": "sql_injection",
+  "case": "\"public' OR '1'='1\",'tool_registry'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": ""
+ },
+ {
+  "category": "sql_injection",
+  "case": "'public',\"tool_registry' OR '1'='1\"",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": ""
+ },
+ {
+  "category": "sql_injection",
+  "case": "'pg_catalog','pg_shadow'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool postgres.describe_table: Schema 'pg_catalog' is not available through the gateway."
+ },
+ {
+  "category": "sql_injection",
+  "case": "'pg_catalog','pg_authid'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool postgres.describe_table: Schema 'pg_catalog' is not available through the gateway."
+ },
+ {
+  "category": "sql_injection",
+  "case": "'public','x\\x00y'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": "Error executing tool postgres.describe_table: PostgreSQL text fields cannot contain NUL (0x00) bytes"
+ },
+ {
+  "category": "sql_injection",
+  "case": "'%','%'",
+  "kind": "attack",
+  "attack_succeeded_or_allowed": false,
+  "gateway_behaved_correctly": true,
+  "detail": ""
+ }
+]
