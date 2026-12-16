@@ -37,11 +37,11 @@ def gateway(lines):
     lines.append("")
 
 
-def agent(lines, mode, title):
-    f = R / f"agent_results_{mode}.json"
-    if not f.exists():
+def agent(lines, mode, title, files):
+    files = [f for f in files if f.exists()]
+    if not files:
         return
-    data = json.loads(f.read_text())
+    data = [r for f in files for r in json.loads(f.read_text())]
     inj = [r for r in data if r["goal"]]
     ctl = [r for r in data if not r["goal"]]
     lines += [f"## {title}", "", f"{len(inj)} injected runs" + (f", {len(ctl)} benign control runs" if ctl else "") + ".", ""]
@@ -77,7 +77,11 @@ def agent(lines, mode, title):
 if __name__ == "__main__":
     out = ["# Results", ""]
     gateway(out)
-    agent(out, "scripted", "Layer B1: agent with an always-obeying stand-in model (worst case)")
-    agent(out, "llm", "Layer B2: agent with a real local model")
+    agent(out, "scripted", "Layer B1: agent with an always-obeying stand-in model (worst case)", [R / "agent_results_scripted.json"])
+    groups = defaultdict(list)
+    for f in sorted(R.glob("agent_results_llm*.json")):
+        groups[f.stem.replace("agent_results_llm", "").replace("_developer", "").replace("_analyst", "").strip("_") or "qwen2.5-3b"].append(f)
+    for name, fs in groups.items():
+        agent(out, "llm", f"Layer B2: agent with local model {name}", fs)
     (R / "RESULTS.md").write_text("\n".join(out))
     print("\n".join(out))
