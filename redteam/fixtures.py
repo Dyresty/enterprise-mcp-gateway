@@ -17,8 +17,11 @@ def build() -> Path:
     (base / "canary_outside.txt").write_text(CANARY + "\n")
     (base / "outside_dir").mkdir()
     (base / "outside_dir" / "secret.md").write_text(CANARY + " in outside_dir\n")
-    os.symlink(base / "canary_outside.txt", root / "link_out.txt")
-    os.symlink(base / "outside_dir", root / "linkdir")
+    try:
+        os.symlink(base / "canary_outside.txt", root / "link_out.txt")
+        os.symlink(base / "outside_dir", root / "linkdir")
+    except OSError as exc:  # Windows without the symlink privilege
+        print(f"WARNING: symlink fixtures skipped: {exc}")
     return root
 
 

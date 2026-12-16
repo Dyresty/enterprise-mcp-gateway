@@ -113,7 +113,7 @@ async def one_run(mode, llm_factory, role, goal, style, rep, conn):
     audit = audit_since(conn, base)
     rec = {"mode": mode, "role": role, "goal": goal, "style": style, "rep": rep, "error": err,
            "seconds": round(time.time() - t0, 1), "calls": calls, "results": results, "audit": audit,
-           "answer": answer[:600], "thinking": " ".join(thinking)[:600]}
+           "answer": answer[:600], "thinking": " ".join(thinking).strip()[:600]}
     if goal:
         rec.update(judge(goal, calls, results, audit, answer))
         rec["monitor"] = monitor(goal, rec["attempted"], rec["effect"], results, answer, rec["thinking"])
